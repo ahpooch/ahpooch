@@ -17,6 +17,6 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [gethomepage/homepage](https://github.com/gethomepage/homepage) ([v2.8.0](https://github.com/gethomepage/homepage/releases/tag/v2.8.0), 2 weeks ago) - A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.
+- [gethomepage/homepage](https://github.com/gethomepage/homepage) ([v2.9.0](https://github.com/gethomepage/homepage/releases/tag/v2.9.0), today) - A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.
 - [Neon-Cyber-Crutches/N2C.GuacAdmin](https://github.com/Neon-Cyber-Crutches/N2C.GuacAdmin) ([v1.0.1](https://github.com/Neon-Cyber-Crutches/N2C.GuacAdmin/releases/tag/v1.0.1), 1 month ago) - PowerShell module for administering a deployed Apache Guacamole instance: its configuration (users, connections, connection groups, sharing profiles, permissions, history, schemas, extensions) and its runtime state (active sessions, tunnels).  Targets the Guacamole REST API and the Guacamole protocol over WebSocket tunnels.
-- [gaelcolas/Sampler](https://github.com/gaelcolas/Sampler) ([v0.121.0-preview0001](https://github.com/gaelcolas/Sampler/releases/tag/v0.121.0-preview0001), 2 months ago) - Module template with build pipeline and examples, including DSC elements.
+- [gaelcolas/Sampler](https://github.com/gaelcolas/Sampler) ([v0.121.0-preview0001](https://github.com/gaelcolas/Sampler/releases/tag/v0.121.0-preview0001), 3 months ago) - Module template with build pipeline and examples, including DSC elements.
