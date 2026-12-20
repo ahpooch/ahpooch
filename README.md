@@ -5,6 +5,7 @@
 
 #### 👷 What I'm currently working on
 
+- [ahpooch/mos-metro-dataset](https://github.com/ahpooch/mos-metro-dataset) - Single-file dataset of Moscow Metro stations, lines, transfers and routes built from data.mos.ru; consumer contract in docs/DATA-CONTRACT.md (1 day ago)
 - [Neon-Cyber-Crutches/N2C.GuacAdmin](https://github.com/Neon-Cyber-Crutches/N2C.GuacAdmin) - PowerShell module for administering a deployed Apache Guacamole instance: its configuration (users, connections, connection groups, sharing profiles, permissions, history, schemas, extensions) and its runtime state (active sessions, tunnels).  Targets the Guacamole REST API and the Guacamole protocol over WebSocket tunnels. (2 months ago)
 - [jdhitsolutions/PSScriptTools](https://github.com/jdhitsolutions/PSScriptTools) - :wrench: :hammer: A set of PowerShell functions to enhance your functions and scripts or to facilitate working in the console. Most should work cross-platform and cross-version. Operating system limitations are handled on a per command basis. The Samples folder contains demonstration scripts. After installing the module run Open-PSScriptToolsHelp. (2 months ago)
 - [ahpooch/Altar](https://github.com/ahpooch/Altar) -  (3 months ago)
